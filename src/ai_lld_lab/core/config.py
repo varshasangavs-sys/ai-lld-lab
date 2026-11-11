@@ -10,6 +10,10 @@ class Settings(BaseSettings):
     environment: str = "development"
     log_level: str = "INFO"
 
+    llm_provider: str = "fake"
+    anthropic_api_key: str | None = None
+    openai_api_key: str | None = None
+
 
 @lru_cache
 def get_settings() -> Settings:
