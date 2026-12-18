@@ -24,6 +24,8 @@ __Why it matters:__
 
 __Scalability angle:__ as the project grows (Days 2–35 add SQLAlchemy, Celery, etc.), dependencies and their configs live in one place. A new developer reads one file to understand the whole project.
 
+_Ruff is a modern, high-speed, and comprehensive solution for Python code quality management, streamlining linting, formatting, and modernization into a single, efficient tool
+
 ## 3. `Makefile` — shortcuts and CI/local parity
 
 __What it is:__ A set of named shortcuts (`install`, `lint`, `format`, `typecheck`, `test`, `check`) that wrap the longer `uv run ...` commands.
